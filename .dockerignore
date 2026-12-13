@@ -6,5 +6,8 @@
 !src/backoff.js
 !src/heartbeat.js
 !src/ws-frames.js
+!src/raw-target.js
+!src/cache-head.js
+!src/tail.js
 !LICENSE
 !NOTICE
